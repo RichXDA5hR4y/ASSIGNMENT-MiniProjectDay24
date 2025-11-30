@@ -1,0 +1,1 @@
+ALTER TABLE movies ADD COLUMN rating DECIMAL(3, 1)
